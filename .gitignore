@@ -1,0 +1,74 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# 环境变量（API Key 等敏感信息）
+.env
+
+# 全量词库（太大，不适合 Git，使用过滤后的精简版）
+stardict.db
+
+# 签名文件与密钥（绝对不能公开）
+*.jks
+*.keystore
+*.key
+key.properties
+
+# 安装包产物（开源仓库不要提交 APK/AAB）
+*.apk
+*.aab
+*.ap_
+*.aab_
+
+# Flutter 自动生成文件
+.flutter-plugins
+.packages
+*.flutter-plugins
+*.flutter_plugin_packages
+
+# 测试数据库（避免测试产生的临时 DB 被提交）
+test/test_*.db
+*.db-wal
+*.db-shm
